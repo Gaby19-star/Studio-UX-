@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genesis UX Studio — UX/UI & Web Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#" class="nav-logo">GENESIS<span>.</span></a>
+  <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="nav-links" aria-expanded="false" onclick="toggleMenu()"><span></span></button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#contacto" class="nav-cta">Iniciar proyecto</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-eyebrow">UX/UI Design & Web Development</div>
+  <h1>
+    Experiencias<br>
+    <span class="outline">digitales</span><br>
+    <span class="grad">que convierten</span>
+  </h1>
+  <p class="hero-desc">Creamos experiencias UX/UI modernas y páginas web de alto rendimiento que ayudan a negocios y startups a crecer online.</p>
+  <p class="hero-sub">Trabajamos con startups, negocios y emprendedores que quieren destacar en el mundo digital.</p>
+  <div class="hero-actions">
+    <a href="#precios" class="btn-primary">Ver planes →</a>
+    <a href="#portfolio" class="btn-secondary">Ver trabajos</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Años de experiencia</div></div>
+    <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Proyectos entregados</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Clientes satisfechos</div></div>
+  </div>
+</section>
+
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="marquee-dot"></span>Diseño UX/UI</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Desarrollo Web</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Landing Pages</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>SaaS Dashboards</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>SEO Técnico</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Branding Digital</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Optimización CRO</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Diseño UX/UI</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Desarrollo Web</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Landing Pages</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>SaaS Dashboards</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>SEO Técnico</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Branding Digital</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Optimización CRO</div>
+  </div>
+</div>
+
+<section class="studio-promise reveal" aria-label="Promesa de trabajo">
+  <div class="promise-copy">
+    <span>Impulsa tu presencia digital</span>
+    <strong>Diseño, desarrollo y soporte pensados para que tu marca se vea clara, confiable y lista para crecer.</strong>
+  </div>
+  <div class="promise-points">
+    <div><span>01</span>Diagnóstico inicial</div>
+    <div><span>02</span>Diseño responsive</div>
+    <div><span>03</span>Soporte post-lanzamiento</div>
+  </div>
+</section>
+
+<section class="section" id="portfolio">
+  <div class="section-header reveal">
+    <div><div class="section-label">Nuestro trabajo</div><h2>Portfolio<br>seleccionado</h2></div>
+    <a href="https://www.behance.net/genessisgarcia" class="section-link" target="_blank" rel="noopener">Ver Behance →</a>
+  </div>
+  <div class="portfolio-toolbar reveal" aria-label="Filtrar proyectos">
+    <button class="portfolio-filter active" type="button" data-filter="all">Todos</button>
+    <button class="portfolio-filter" type="button" data-filter="web">Web</button>
+    <button class="portfolio-filter" type="button" data-filter="app">Apps</button>
+    <button class="portfolio-filter" type="button" data-filter="dashboard">Sistemas</button>
+  </div>
+  <div class="portfolio-grid reveal" id="portfolio-grid">
+    <!-- proyectos se renderizan con JS -->
+  </div>
+  <div class="portfolio-note reveal">
+    <span>Proyectos publicados en Behance</span>
+    <a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener">Explorar portafolio completo →</a>
+  </div>
+</section>
+
+<div class="project-modal" id="project-modal" aria-hidden="true">
+  <div class="project-modal-backdrop" onclick="closeProjectModal()"></div>
+  <div class="project-modal-panel" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <button class="project-modal-close" type="button" onclick="closeProjectModal()" aria-label="Cerrar detalle">×</button>
+    <div class="project-modal-preview" id="project-modal-preview"></div>
+    <div class="project-modal-content">
+      <div class="portfolio-cat" id="project-modal-cat"></div>
+      <h3 id="project-modal-title"></h3>
+      <p id="project-modal-desc"></p>
+      <div class="project-modal-meta" id="project-modal-meta"></div>
+      <div class="project-modal-tools" id="project-modal-tools"></div>
+      <div class="project-modal-actions">
+        <a id="project-modal-link" class="btn-primary" href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener">Ver en Behance →</a>
+        <button class="btn-outline" type="button" onclick="closeProjectModal()">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section services-section" id="servicios">
+  <div class="section-header reveal">
+    <div><div class="section-label">Lo que hacemos</div><h2>Servicios<br>digitales</h2></div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">01</div>
+      <div class="service-title">Diseño UX/UI</div>
+      <p class="service-desc">Interfaces modernas y experiencias centradas en el usuario que aumentan la conversión y mejoran la usabilidad.</p>
+      <ul class="service-list"><li>Wireframes y prototipos</li><li>Diseño responsive</li><li>Sistema de diseño completo</li><li>Tests de usabilidad</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">02</div>
+      <div class="service-title">Desarrollo Web</div>
+      <p class="service-desc">Páginas web rápidas, seguras y optimizadas utilizando tecnologías modernas y código limpio y escalable.</p>
+      <ul class="service-list"><li>Next.js / React / Vue</li><li>CMS: WordPress, Webflow</li><li>Integraciones API</li><li>Core Web Vitals optimizados</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">03</div>
+      <div class="service-title">Landing Pages & Conversion</div>
+      <p class="service-desc">Landing pages estratégicas diseñadas para convertir visitantes en clientes con enfoque en resultados medibles.</p>
+      <ul class="service-list"><li>Copywriting estratégico</li><li>A/B Testing</li><li>Optimización de conversión</li><li>Integración con CRM</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">04</div>
+      <div class="service-title">SEO & Rendimiento</div>
+      <p class="service-desc">Ajustes técnicos para que tu web cargue rápido, sea fácil de encontrar y entregue una experiencia estable.</p>
+      <ul class="service-list"><li>Core Web Vitals</li><li>SEO básico on-page</li><li>Estructura semántica</li><li>Optimización móvil</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">05</div>
+      <div class="service-title">Analítica & Resultados</div>
+      <p class="service-desc">Implementamos medición para entender qué hacen tus visitantes y tomar mejores decisiones después del lanzamiento.</p>
+      <ul class="service-list"><li>Eventos clave</li><li>Seguimiento de formularios</li><li>Reportes simples</li><li>Mejoras continuas</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">06</div>
+      <div class="service-title">Soporte Continuo</div>
+      <p class="service-desc">Acompañamiento técnico para mantener tu sitio actualizado, seguro y alineado con nuevas necesidades del negocio.</p>
+      <ul class="service-list"><li>Mantenimiento mensual</li><li>Backups y seguridad</li><li>Cambios menores</li><li>Soporte por WhatsApp</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header reveal" style="justify-content:center;flex-direction:column;align-items:center;text-align:center;">
+    <div class="section-label" style="justify-content:center;">Cómo trabajamos</div>
+    <h2>Nuestro proceso</h2>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal"><span class="step-num">01</span><div class="step-title">Consulta</div><p class="step-desc">Escuchamos tu idea, detectamos necesidades y definimos el objetivo principal del proyecto.</p></div>
+    <div class="process-step reveal"><span class="step-num">02</span><div class="step-title">Planificación</div><p class="step-desc">Ordenamos secciones, contenidos, funcionalidades y prioridades antes de diseñar.</p></div>
+    <div class="process-step reveal"><span class="step-num">03</span><div class="step-title">Diseño & Desarrollo</div><p class="step-desc">Creamos la experiencia visual y construimos una web rápida, responsive y clara.</p></div>
+    <div class="process-step reveal"><span class="step-num">04</span><div class="step-title">Lanzamiento</div><p class="step-desc">Probamos, ajustamos y publicamos el proyecto con una entrega ordenada.</p></div>
+    <div class="process-step reveal"><span class="step-num">05</span><div class="step-title">Soporte</div><p class="step-desc">Te acompañamos después del lanzamiento con mejoras, mantenimiento y ajustes.</p></div>
+  </div>
+</section>
+
+<section class="section pricing-section" id="precios">
+  <div class="section-header reveal" style="justify-content:center;flex-direction:column;align-items:center;text-align:center;">
+    <div class="section-label" style="justify-content:center;">Inversión</div>
+    <h2>Planes claros, sin sorpresas</h2>
+  </div>
+  <div class="pricing-grid reveal">
+    <div class="pricing-card">
+      <div class="plan-badge">Starter</div><div class="plan-name">Pack Visual</div>
+      <p class="pricing-desc">Contenido visual profesional con línea gráfica lista para publicar.</p>
+      <div class="pricing-price"><sup>$</sup>90<span style="font-size:24px"> – 180</span></div>
+      <div class="pricing-period">pago único · entrega en 3–5 días</div>
+      <div class="divider"></div>
+      <ul class="pricing-features"><li class="pricing-feature">3 piezas gráficas premium</li><li class="pricing-feature">Línea visual personalizada</li><li class="pricing-feature">Formatos para redes</li><li class="pricing-feature">Archivos editables</li><li class="pricing-feature">2 revisiones</li><li class="pricing-feature no">Web incluida</li><li class="pricing-feature no">Gestión de redes</li></ul>
+      <button class="btn-plan">Solicitar pack</button>
+    </div>
+    <div class="pricing-card">
+      <div class="plan-badge">Essential</div><div class="plan-name">Landing Page</div>
+      <p class="pricing-desc">Página estratégica para vender, captar leads o presentar un servicio.</p>
+      <div class="pricing-price"><sup>$</sup>500<span style="font-size:24px"> – 900</span></div>
+      <div class="pricing-period">pago único · entrega en 7–10 días</div>
+      <div class="divider"></div>
+      <ul class="pricing-features"><li class="pricing-feature">1 página completa</li><li class="pricing-feature">Diseño UX/UI responsive</li><li class="pricing-feature">Copy y estructura de conversión</li><li class="pricing-feature">Formulario de contacto</li><li class="pricing-feature">SEO básico on-page</li><li class="pricing-feature">2 revisiones</li><li class="pricing-feature no">Múltiples páginas</li></ul>
+      <button class="btn-plan">Empezar ahora</button>
+    </div>
+    <div class="pricing-card featured">
+      <div class="plan-badge">⭐ Professional</div><div class="plan-name">Web Corporativa</div>
+      <p class="pricing-desc">Sitio completo de 4–6 páginas con diseño UX/UI, SEO inicial y base escalable.</p>
+      <div class="pricing-price"><sup>$</sup>1.200<span style="font-size:24px"> – 2.500</span></div>
+      <div class="pricing-period">pago único · entrega en 14–21 días</div>
+      <div class="divider"></div>
+      <ul class="pricing-features"><li class="pricing-feature">Inicio, Nosotros, Servicios, Contacto</li><li class="pricing-feature">Diseño UX/UI premium</li><li class="pricing-feature">Arquitectura responsive completa</li><li class="pricing-feature">SEO básico on-page</li><li class="pricing-feature">Orientación dominio y hosting</li><li class="pricing-feature">3 revisiones</li><li class="pricing-feature">Soporte 1 mes</li></ul>
+      <button class="btn-plan">Empezar ahora</button>
+    </div>
+    <div class="pricing-card">
+      <div class="plan-badge">Business</div><div class="plan-name">Sistema / Dashboard</div>
+      <p class="pricing-desc">Panel interno o sistema web para gestionar procesos, datos, usuarios o inventario.</p>
+      <div class="pricing-price"><sup>$</sup>2.500<span style="font-size:24px"> – 6.000</span></div>
+      <div class="pricing-period">por proyecto · alcance definido</div>
+      <div class="divider"></div>
+      <ul class="pricing-features"><li class="pricing-feature">Análisis de requerimientos</li><li class="pricing-feature">Diseño UX/UI del sistema</li><li class="pricing-feature">Dashboard y módulos principales</li><li class="pricing-feature">Roles, estados o flujos</li><li class="pricing-feature">Base de datos orientada</li><li class="pricing-feature">4 revisiones por módulo</li><li class="pricing-feature no">Hosting/licencias incluidas</li></ul>
+      <button class="btn-plan">Cotizar sistema</button>
+    </div>
+    <div class="pricing-card">
+      <div class="plan-badge">Growth</div><div class="plan-name">Mantenimiento</div>
+      <p class="pricing-desc">Actualizaciones, seguridad, backups y soporte mensual para mantener tu web estable.</p>
+      <div class="pricing-price"><sup>$</sup>120<span style="font-size:24px"> – 250</span></div>
+      <div class="pricing-period">por mes · sin permanencia</div>
+      <div class="divider"></div>
+      <ul class="pricing-features"><li class="pricing-feature">Actualizaciones de contenido</li><li class="pricing-feature">Seguridad y backups</li><li class="pricing-feature">Cambios visuales menores</li><li class="pricing-feature">Reporte mensual</li><li class="pricing-feature">Soporte por WhatsApp</li><li class="pricing-feature no">Rediseño completo</li><li class="pricing-feature no">Nuevas páginas completas</li></ul>
+      <button class="btn-plan">Contratar plan</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="section contact-help-section" id="contacto">
+  <div class="contact-help-grid reveal">
+    <div class="contact-help-copy">
+      <div class="section-label">Contacto</div>
+      <h2>Estamos aquí<br><span>para ayudarte</span></h2>
+      <p>Envíanos los detalles de tu proyecto y te orientamos hacia la solución digital que tu negocio necesita.</p>
+      <div class="direct-contact">
+        <div>
+          <span>¿Prefieres hablarnos directamente?</span>
+          <strong>Respondemos por Telegram para revisar tu idea, tiempos y próximos pasos.</strong>
+        </div>
+        <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" class="telegram-inline">Abrir Telegram →</a>
+      </div>
+    </div>
+    <form class="contact-form-card" onsubmit="sendContactMessage(event)">
+      <div class="form-group">
+        <label class="form-label" for="contact-name">Nombre</label>
+        <input type="text" id="contact-name" class="form-input" placeholder="Nombre completo" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="contact-email">Email</label>
+        <input type="email" id="contact-email" class="form-input" placeholder="Correo electrónico" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="contact-message">Mensaje</label>
+        <textarea id="contact-message" class="form-input form-textarea" placeholder="Cuéntanos qué necesitas crear, mejorar o automatizar" required></textarea>
+      </div>
+      <button class="btn-submit" type="submit">Enviar mensaje →</button>
+      <p class="contact-form-note">El botón abrirá Telegram para continuar la conversación.</p>
+    </form>
+  </div>
+</section>
+<section class="section faq-section" id="faq">
+  <div style="text-align:center;" class="reveal">
+    <div class="section-label" style="justify-content:center;">Preguntas frecuentes</div>
+    <h2>¿Tienes dudas?</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cuánto tiempo toma hacer una web?<div class="faq-icon">+</div></div><div class="faq-a">Depende del plan. Una Landing Page suele tomar 7–10 días hábiles, una Web Corporativa entre 14–21 días y un sistema se estima por módulos después de definir el alcance. Siempre trabajamos con plazos acordados y te mantenemos informado en cada etapa.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Qué necesito para comenzar?<div class="faq-icon">+</div></div><div class="faq-a">Solo necesitas tener claro el objetivo de tu web. Nosotros te guiamos en todo lo demás: textos, imágenes, estructura. Si ya tienes contenido propio, mucho mejor.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿La web queda en mis manos después del proyecto?<div class="faq-icon">+</div></div><div class="faq-a">Absolutamente. Al finalizar recibes todos los accesos: hosting, dominio, panel de administración y código fuente. Tu web es 100% tuya desde el primer día.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Pueden actualizar mi web actual?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Ofrecemos rediseño UX, migración y mantenimiento para webs existentes. Analizamos tu sitio, identificamos oportunidades y proponemos una solución a medida.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Ofrecen soporte post-lanzamiento?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Todos los planes incluyen soporte gratuito post-entrega. Además ofrecemos mantenimiento mensual con actualizaciones, backups y soporte técnico prioritario.</div></div>
+  </div>
+</section>
+
+<div class="cta-section reveal" id="cta-final">
+  <div class="cta-left">
+    <div class="cta-label">¿Listo para empezar?</div>
+    <div class="cta-title">Construyamos la próxima experiencia digital de tu negocio</div>
+  </div>
+  <div class="cta-actions">
+    <a href="/cdn-cgi/l/email-protection#1c7473707d5c7b7972796f756f6964326f6869787573" class="btn-white">Hablar con el equipo →</a>
+    <a href="https://t.me/Genessisgarcia1" class="btn-outline">Ver planes</a>
+  </div>
+</div>
+
+<a class="telegram-float" href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" aria-label="Escribir por Telegram">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.2 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.5 1 12c-1-.3-1-1 .2-1.5L20.4 3c.9-.3 1.7.2 1.4 1.2Z"/></svg>
+</a>
+<footer>
+  <div class="footer-logo">GENESIS<span>.</span></div>
+  <div class="footer-copy">© <span id="current-year">2026</span> Genesis UX Studio</div>
+  <div class="footer-links">
+    <a href="#">Fiverr</a><a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener">Behance</a><a href="#">LinkedIn</a><a href="#">GitHub</a>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
