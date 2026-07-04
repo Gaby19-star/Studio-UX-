@@ -1,5 +1,22 @@
 [
   {
+    "id": "rediseno-de-tu-despligue-digital",
+    "title": "Rediseño de tu Despligue Digital",
+    "cat": "UX/UI · App móvil",
+    "type": "app",
+    "abbr": "RDTD",
+    "url": "https://www.behance.net/gallery/251623225/Rediseno-de-tu-Despligue-Digital",
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/source/e6ae9f251623225.Y3JvcCw5NDksNzQzLDMxNSww.png",
+    "desc": "Proyecto publicado en Behance por Genesis UX Studio.",
+    "scope": "App móvil",
+    "role": "UX/UI + Web",
+    "year": "2026",
+    "tools": [
+      "Mobile UI",
+      "Flujos"
+    ]
+  },
+  {
     "id": "inversiones-3j",
     "title": "Inversiones 3J",
     "cat": "Web · Proyecto digital",
@@ -74,55 +91,55 @@
   {
     "id": "qr",
     "title": "QR",
-    "cat": "Web · Proyecto digital",
-    "type": "web",
+    "cat": "UX/UI · App móvil",
+    "type": "app",
     "abbr": "Q",
     "url": "https://www.behance.net/gallery/244042235/QR",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/source/65ac1b244042235.Y3JvcCwxMDI5LDgwNSwxMTksMA.png",
     "desc": "Proyecto publicado en Behance por Genesis UX Studio.",
-    "scope": "Web",
+    "scope": "App móvil",
     "role": "UX/UI + Web",
     "year": "2026",
     "tools": [
-      "UX/UI",
-      "Web",
-      "Responsive"
+      "Mobile UI",
+      "Flujos",
+      "Prototipo"
     ]
   },
   {
     "id": "finance-web",
     "title": "Finance-Web",
-    "cat": "Web · Proyecto digital",
-    "type": "web",
+    "cat": "UX/UI · App móvil",
+    "type": "app",
     "abbr": "F",
     "url": "https://www.behance.net/gallery/243632895/Finance-Web",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/source/c36db4243632895.Y3JvcCwxMDI1LDgwMiw0MTMsMA.png",
     "desc": "Proyecto publicado en Behance por Genesis UX Studio.",
-    "scope": "Web",
+    "scope": "App móvil",
     "role": "UX/UI + Web",
     "year": "2026",
     "tools": [
-      "UX/UI",
-      "Web",
-      "Responsive"
+      "Mobile UI",
+      "Flujos",
+      "Prototipo"
     ]
   },
   {
     "id": "servicios-profesionales-de-limpieza",
     "title": "Servicios profesionales de limpieza",
-    "cat": "Web · Servicios profesionales",
-    "type": "web",
+    "cat": "UX/UI · App móvil",
+    "type": "app",
     "abbr": "SPDL",
     "url": "https://www.behance.net/gallery/242051271/Servicios-profesionales-de-limpieza",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/source/9af2f9242051271.Y3JvcCwxMDU5LDgyOSwzOTYsMA.png",
     "desc": "Proyecto publicado en Behance por Genesis UX Studio.",
-    "scope": "Web",
+    "scope": "App móvil",
     "role": "UX/UI + Web",
     "year": "2026",
     "tools": [
-      "UX/UI",
-      "Web",
-      "Responsive"
+      "Mobile UI",
+      "Flujos",
+      "Prototipo"
     ]
   }
 ]
