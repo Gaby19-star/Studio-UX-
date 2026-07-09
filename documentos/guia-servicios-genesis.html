@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Guía de servicios y precios - Genesis UX Studio</title>
+<style>
+  @page { size: Letter; margin: 18mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: #101318;
+    font-family: Arial, sans-serif;
+    line-height: 1.55;
+    background: #fff;
+  }
+  .cover {
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: 4px solid #2563eb;
+  }
+  .eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -1px;
+    margin: 0 0 22px;
+  }
+  h2 {
+    font-size: 28px;
+    line-height: 1.1;
+    margin: 42px 0 16px;
+    padding-top: 8px;
+    border-top: 1px solid #d9dee8;
+  }
+  h3 {
+    font-size: 18px;
+    margin: 22px 0 8px;
+  }
+  p { margin: 0 0 12px; }
+  .muted { color: #5d6675; }
+  .meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 34px;
+  }
+  .meta div, .card, .price-row, .checklist li {
+    border: 1px solid #d9dee8;
+    background: #f8fafc;
+  }
+  .meta div { padding: 14px; }
+  .meta span, .label {
+    display: block;
+    color: #687386;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .meta strong { font-size: 16px; }
+  .toc {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 26px;
+  }
+  .toc div { padding: 14px; border-left: 3px solid #2563eb; background: #f8fafc; }
+  .price-table { display: grid; gap: 10px; margin: 18px 0 28px; }
+  .price-row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 14px;
+    padding: 14px;
+    page-break-inside: avoid;
+  }
+  .price {
+    color: #2563eb;
+    font-size: 22px;
+    font-weight: 800;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .card {
+    padding: 18px;
+    page-break-inside: avoid;
+  }
+  ul { margin: 8px 0 0 18px; padding: 0; }
+  li { margin-bottom: 6px; }
+  .checklist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    list-style: none;
+    margin-left: 0;
+  }
+  .checklist li { padding: 12px; margin: 0; }
+  .note {
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: #eef6ff;
+    border-left: 4px solid #22d3ee;
+  }
+  .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+  <section class="cover">
+    <div class="eyebrow">Genesis UX Studio</div>
+    <h1>Guía de servicios, precios y proceso</h1>
+    <p class="muted">Documento interno para explicar qué incluye cada servicio, qué se necesita para comenzar y cómo cotizar proyectos de diseño, web, mantenimiento y sistemas.</p>
+    <div class="meta">
+      <div><span>Actualizado</span><strong>Mayo 2026</strong></div>
+      <div><span>Moneda</span><strong>USD</strong></div>
+      <div><span>Uso</span><strong>Ventas y briefing</strong></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resumen de precios</h2>
+    <div class="price-table">
+      <div class="price-row"><strong>Pack Visual</strong><div class="price">$90 - $180</div><div>Entrega en 3-5 días</div></div>
+      <div class="price-row"><strong>Landing Page</strong><div class="price">$500 - $900</div><div>Entrega en 7-10 días</div></div>
+      <div class="price-row"><strong>Web Corporativa</strong><div class="price">$1,200 - $2,500</div><div>Entrega en 14-21 días</div></div>
+      <div class="price-row"><strong>Sistema / Dashboard</strong><div class="price">$2,500 - $6,000</div><div>Por alcance y módulos</div></div>
+      <div class="price-row"><strong>Mantenimiento</strong><div class="price">$120 - $250/mes</div><div>Mensual, sin permanencia</div></div>
+    </div>
+    <div class="note">Estos rangos son base. El precio final depende del alcance, cantidad de pantallas o páginas, integraciones, urgencia, contenido disponible y cantidad de revisiones.</div>
+  </section>
+
+  <section>
+    <h2>Qué incluye cada servicio</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="label">Starter</span>
+        <h3>Pack Visual</h3>
+        <p>Ideal para negocios que necesitan piezas gráficas consistentes para redes o campañas puntuales.</p>
+        <ul>
+          <li>3 piezas gráficas premium.</li>
+          <li>Línea visual personalizada.</li>
+          <li>Adaptación a formatos de redes.</li>
+          <li>Archivos finales y editables.</li>
+          <li>2 rondas de revisión.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">Essential</span>
+        <h3>Landing Page</h3>
+        <p>Para vender un servicio, validar una idea, captar leads o presentar una oferta con claridad.</p>
+        <ul>
+          <li>Una página completa responsive.</li>
+          <li>Estructura orientada a conversión.</li>
+          <li>Secciones: hero, beneficios, servicios, CTA y contacto.</li>
+          <li>Formulario o enlace directo a WhatsApp/correo.</li>
+          <li>SEO básico on-page.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">Professional</span>
+        <h3>Web Corporativa</h3>
+        <p>Para negocios que necesitan presencia completa, confianza y una base escalable para crecer.</p>
+        <ul>
+          <li>4-6 páginas o secciones principales.</li>
+          <li>Diseño UX/UI premium.</li>
+          <li>Arquitectura responsive completa.</li>
+          <li>SEO básico, performance y estructura clara.</li>
+          <li>Orientación para dominio y hosting.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">Business</span>
+        <h3>Sistema / Dashboard</h3>
+        <p>Para automatizar procesos, gestionar información o crear paneles internos de operación.</p>
+        <ul>
+          <li>Levantamiento de requerimientos.</li>
+          <li>Diseño UX/UI de pantallas y flujos.</li>
+          <li>Módulos principales del sistema.</li>
+          <li>Roles, estados, formularios o paneles.</li>
+          <li>Orientación de base de datos e integraciones.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">Growth</span>
+        <h3>Mantenimiento</h3>
+        <p>Para mantener una web estable, actualizada y lista para vender sin descuidar seguridad ni contenido.</p>
+        <ul>
+          <li>Actualizaciones de contenido.</li>
+          <li>Backups, seguridad y monitoreo básico.</li>
+          <li>Cambios visuales menores.</li>
+          <li>Reporte mensual.</li>
+          <li>Soporte por WhatsApp.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-break">
+    <h2>Qué se debe hacer antes de comenzar</h2>
+    <ul class="checklist">
+      <li>Definir objetivo principal: vender, captar leads, informar, automatizar o gestionar.</li>
+      <li>Identificar público objetivo y tono de comunicación.</li>
+      <li>Reunir logo, colores, imágenes, textos y accesos disponibles.</li>
+      <li>Listar páginas, secciones o módulos necesarios.</li>
+      <li>Definir referencias visuales: sitios o apps que gusten y que no gusten.</li>
+      <li>Confirmar dominio, hosting, correo o plataforma actual.</li>
+      <li>Priorizar funcionalidades: imprescindible, deseable y futuro.</li>
+      <li>Acordar calendario, revisiones y responsable de aprobar.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Proceso recomendado</h2>
+    <div class="cards">
+      <div class="card"><h3>1. Brief</h3><p>Entender el negocio, problema, audiencia, competencia, objetivo y alcance real del proyecto.</p></div>
+      <div class="card"><h3>2. Estructura</h3><p>Definir mapa de páginas, secciones, módulos, jerarquía de contenido y llamados a la acción.</p></div>
+      <div class="card"><h3>3. Diseño UX/UI</h3><p>Crear wireframes o layouts visuales, resolver navegación, experiencia móvil y estilo visual.</p></div>
+      <div class="card"><h3>4. Desarrollo</h3><p>Construir la página o sistema, integrar formularios, datos, estilos responsive y optimización básica.</p></div>
+      <div class="card"><h3>5. Revisión</h3><p>Probar en desktop y móvil, corregir textos, detalles visuales, enlaces, formularios y rendimiento.</p></div>
+      <div class="card"><h3>6. Entrega</h3><p>Publicar, entregar accesos, archivos, documentación básica y recomendaciones de mantenimiento.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cómo cotizar sistemas</h2>
+    <p>Los sistemas no deben cotizarse solo por “pantallas”. Se cotizan por alcance funcional, complejidad de datos, roles, integraciones y reglas de negocio.</p>
+    <h3>Preguntas clave</h3>
+    <ul>
+      <li>¿Qué problema operativo resuelve?</li>
+      <li>¿Quiénes lo usarán y qué permisos tendrá cada rol?</li>
+      <li>¿Qué datos se crean, editan, consultan o eliminan?</li>
+      <li>¿Qué reportes, filtros o dashboards necesita?</li>
+      <li>¿Requiere login, pagos, notificaciones, exportaciones o integraciones?</li>
+      <li>¿Hay que migrar datos existentes?</li>
+    </ul>
+    <div class="note">Para sistemas, recomienda separar el proyecto por fases: MVP inicial, módulos secundarios y mejoras futuras. Esto reduce riesgo y facilita cerrar el presupuesto.</div>
+  </section>
+
+  <section>
+    <h2>Condiciones sugeridas</h2>
+    <ul>
+      <li>Inicio con 50% de anticipo y 50% antes de publicar o entregar archivos finales.</li>
+      <li>Las revisiones incluidas deben estar claramente limitadas por plan.</li>
+      <li>Cambios fuera de alcance se cotizan aparte.</li>
+      <li>Dominio, hosting, licencias, plugins premium y herramientas externas no están incluidos salvo que se indique.</li>
+      <li>La entrega depende de recibir contenido, feedback y aprobaciones a tiempo.</li>
+    </ul>
+  </section>
+</body>
+</html>
