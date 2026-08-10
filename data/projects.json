@@ -1,4 +1,43 @@
 [
+
+ {
+    "id": "Guia-de-diseño",
+    "title": "Guia de diseño",
+    "cat": "UX/UI · Web",
+    "type": "web",
+    "abbr": "RDTD",
+    "url": "https://www.behance.net/gallery/253492011/Guia-de-Diseno",
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/a34bbb253492011.Y3JvcCw5MDgsNzEwLDAsMTM.png",
+    "desc": "Proyecto publicado en Behance por Genessis UX Studio.",
+    "scope": "Web",
+    "role": "UX/UI + Web",
+    "year": "2026",
+    "tools": [
+      "Web",
+      "Flujos",
+      "Prototipo"
+    ]
+  },
+
+  {
+    "id": "rediseno-de-studio-ux",
+    "title": "Rediseño de Studio UX",
+    "cat": "UX/UI · Web",
+    "type": "web",
+    "abbr": "RDTD",
+    "url": "https://www.behance.net/gallery/254048143/Rediseno-de-UX-STUDIO",
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/a5e6e1254048143.Y3JvcCw5MzUsNzMyLDMxNSww.png",
+    "desc": "Proyecto publicado en Behance por Genessis UX Studio.",
+    "scope": "Web",
+    "role": "UX/UI + Web",
+    "year": "2026",
+    "tools": [
+      "Web",
+      "Flujos",
+      "Prototipo"
+    ]
+  },
+
   {
     "id": "rediseno-de-tu-despligue-digital",
     "title": "Rediseño de tu Despligue Digital",
