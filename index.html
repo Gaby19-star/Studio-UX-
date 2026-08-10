@@ -5,38 +5,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Genessis UX Studio — UX/UI & Web Development</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 <nav id="navbar">
-  <a href="#" class="nav-logo">GENESSIS<span>.</span></a>
+  <a href="#" class="nav-logo">Genessis<span>.</span></a>
   <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="nav-links" aria-expanded="false" onclick="toggleMenu()"><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#servicios">Servicios</a></li>
-    <li><a href="#portfolio">Portfolio</a></li>
-    <li><a href="#precios">Precios</a></li>
-    <li><a href="#contacto" class="nav-cta">Iniciar proyecto</a></li>
+    <li><a href="#servicios">/servicios</a></li>
+    <li><a href="#portfolio">/portfolio</a></li>
+    <li><a href="#precios">/precios</a></li>
+    <li><a href="#contacto">/contacto</a></li>
+    <li><a href="https://forms.gle/D3tJPPnVQ3jFhB8i7" target="_blank" rel="noopener" class="nav-cta">Iniciar proyecto ↗</a></li>
   </ul>
 </nav>
 
 <section class="hero">
-  <div class="hero-eyebrow">UX/UI Design & Web Development</div>
-  <h1>
-    Experiencias<br>
-    <span class="outline">digitales</span><br>
-    <span class="grad">que convierten</span>
-  </h1>
-  <p class="hero-desc">Creamos experiencias UX/UI modernas y páginas web de alto rendimiento que ayudan a negocios y startups a crecer online.</p>
-  <p class="hero-sub">Trabajamos con startups, negocios y emprendedores que quieren destacar en el mundo digital.</p>
-  <div class="hero-actions">
-    <a href="#portfolio" class="btn-secondary">Ver trabajos</a>
-  </div>
-  <div class="hero-stats">
-    <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Años de experiencia</div></div>
-    <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Proyectos entregados</div></div>
-    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Clientes satisfechos</div></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="hero-badge"><span class="dot"></span>Disponible para nuevos proyectos</div>
+      <h1>Diseño y código<br>para negocios que<br><span class="grad">quieren crecer</span></h1>
+      <p class="hero-desc">Soy Genessis, diseñadora UX/UI y desarrolladora full stack. Construyo interfaces claras y webs rápidas para startups, negocios y emprendedores que quieren destacar online.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn-primary">Ver proyectos ↗</a>
+        <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" class="btn-secondary">Hablemos de tu proyecto →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Años de experiencia</div></div>
+        <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Proyectos entregados</div></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Clientes satisfechos</div></div>
+      </div>
+    </div>
+    <div class="hero-panel" aria-hidden="true">
+      <div class="panel-card">
+        <div class="panel-bar">
+          <span></span><span></span><span></span>
+          <div class="panel-bar-title">Genessisuxstudio.status</div>
+        </div>
+        <div class="panel-body">
+          <div class="panel-row"><span class="panel-key">rol</span><span class="panel-val">UX/UI Design + Full Stack</span></div>
+          <div class="panel-row"><span class="panel-key">stack</span><span class="panel-val">React · Next.js · Node · Figma</span></div>
+          <div class="panel-row"><span class="panel-key">base</span><span class="panel-val">Venezuela, remoto LatAm</span></div>
+          <div class="panel-row"><span class="panel-key">estado</span><span class="panel-val panel-status"><span class="dot"></span>Aceptando proyectos</span></div>
+        </div>
+        <div class="panel-tags">
+          <span>UX/UI</span><span>Web</span><span>Dashboards</span><span>Branding</span>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -183,57 +201,56 @@
     <div class="pricing-card">
       <div class="plan-badge">Starter</div><div class="plan-name">Pack Visual</div>
       <p class="pricing-desc">Contenido visual profesional con línea gráfica lista para publicar.</p>
-      <div class="pricing-price"><sup>$</sup>90<span style="font-size:24px"> – 180</span></div>
+      <div class="pricing-price"><sup>$</sup>90<span style="font-size:22px"> – 180</span></div>
       <div class="pricing-period">pago único · entrega en 3–5 días</div>
       <div class="divider"></div>
       <ul class="pricing-features"><li class="pricing-feature">3 piezas gráficas premium</li><li class="pricing-feature">Línea visual personalizada</li><li class="pricing-feature">Formatos para redes</li><li class="pricing-feature">Archivos editables</li><li class="pricing-feature">2 revisiones</li><li class="pricing-feature no">Web incluida</li><li class="pricing-feature no">Gestión de redes</li></ul>
-      <button class="btn-plan">Solicitar pack</button>
+      <button class="btn-plan" type="button" onclick="openTelegramPlan('Pack Visual')">Solicitar pack</button>
     </div>
     <div class="pricing-card">
       <div class="plan-badge">Essential</div><div class="plan-name">Landing Page</div>
       <p class="pricing-desc">Página estratégica para vender, captar leads o presentar un servicio.</p>
-      <div class="pricing-price"><sup>$</sup>500<span style="font-size:24px"> – 900</span></div>
+      <div class="pricing-price"><sup>$</sup>500<span style="font-size:22px"> – 900</span></div>
       <div class="pricing-period">pago único · entrega en 7–10 días</div>
       <div class="divider"></div>
       <ul class="pricing-features"><li class="pricing-feature">1 página completa</li><li class="pricing-feature">Diseño UX/UI responsive</li><li class="pricing-feature">Copy y estructura de conversión</li><li class="pricing-feature">Formulario de contacto</li><li class="pricing-feature">SEO básico on-page</li><li class="pricing-feature">2 revisiones</li><li class="pricing-feature no">Múltiples páginas</li></ul>
-      <button class="btn-plan">Empezar ahora</button>
+      <button class="btn-plan" type="button" onclick="openTelegramPlan('Landing Page')">Empezar ahora</button>
     </div>
     <div class="pricing-card featured">
-      <div class="plan-badge">⭐ Professional</div><div class="plan-name">Web Corporativa</div>
+      <div class="plan-badge">★ Professional</div><div class="plan-name">Web Corporativa</div>
       <p class="pricing-desc">Sitio completo de 4–6 páginas con diseño UX/UI, SEO inicial y base escalable.</p>
-      <div class="pricing-price"><sup>$</sup>1.200<span style="font-size:24px"> – 2.500</span></div>
+      <div class="pricing-price"><sup>$</sup>1.200<span style="font-size:22px"> – 2.500</span></div>
       <div class="pricing-period">pago único · entrega en 14–21 días</div>
       <div class="divider"></div>
       <ul class="pricing-features"><li class="pricing-feature">Inicio, Nosotros, Servicios, Contacto</li><li class="pricing-feature">Diseño UX/UI premium</li><li class="pricing-feature">Arquitectura responsive completa</li><li class="pricing-feature">SEO básico on-page</li><li class="pricing-feature">Orientación dominio y hosting</li><li class="pricing-feature">3 revisiones</li><li class="pricing-feature">Soporte 1 mes</li></ul>
-      <button class="btn-plan">Empezar ahora</button>
+      <button class="btn-plan" type="button" onclick="openTelegramPlan('Web Corporativa')">Empezar ahora</button>
     </div>
     <div class="pricing-card">
       <div class="plan-badge">Business</div><div class="plan-name">Sistema / Dashboard</div>
       <p class="pricing-desc">Panel interno o sistema web para gestionar procesos, datos, usuarios o inventario.</p>
-      <div class="pricing-price"><sup>$</sup>2.500<span style="font-size:24px"> – 6.000</span></div>
+      <div class="pricing-price"><sup>$</sup>2.500<span style="font-size:22px"> – 6.000</span></div>
       <div class="pricing-period">por proyecto · alcance definido</div>
       <div class="divider"></div>
       <ul class="pricing-features"><li class="pricing-feature">Análisis de requerimientos</li><li class="pricing-feature">Diseño UX/UI del sistema</li><li class="pricing-feature">Dashboard y módulos principales</li><li class="pricing-feature">Roles, estados o flujos</li><li class="pricing-feature">Base de datos orientada</li><li class="pricing-feature">4 revisiones por módulo</li><li class="pricing-feature no">Hosting/licencias incluidas</li></ul>
-      <button class="btn-plan">Cotizar sistema</button>
+      <button class="btn-plan" type="button" onclick="openTelegramPlan('Sistema / Dashboard')">Cotizar sistema</button>
     </div>
     <div class="pricing-card">
       <div class="plan-badge">Growth</div><div class="plan-name">Mantenimiento</div>
       <p class="pricing-desc">Actualizaciones, seguridad, backups y soporte mensual para mantener tu web estable.</p>
-      <div class="pricing-price"><sup>$</sup>120<span style="font-size:24px"> – 250</span></div>
+      <div class="pricing-price"><sup>$</sup>120<span style="font-size:22px"> – 250</span></div>
       <div class="pricing-period">por mes · sin permanencia</div>
       <div class="divider"></div>
       <ul class="pricing-features"><li class="pricing-feature">Actualizaciones de contenido</li><li class="pricing-feature">Seguridad y backups</li><li class="pricing-feature">Cambios visuales menores</li><li class="pricing-feature">Reporte mensual</li><li class="pricing-feature">Soporte por WhatsApp</li><li class="pricing-feature no">Rediseño completo</li><li class="pricing-feature no">Nuevas páginas completas</li></ul>
-      <button class="btn-plan">Contratar plan</button>
+      <button class="btn-plan" type="button" onclick="openTelegramPlan('Mantenimiento')">Contratar plan</button>
     </div>
   </div>
 </section>
-
 
 <section class="section contact-help-section" id="contacto">
   <div class="contact-help-grid reveal">
     <div class="contact-help-copy">
       <div class="section-label">Contacto</div>
-      <h2>Estamos aquí<br><span>para ayudarte</span></h2>
+      <h2>Estamos aquí<br><span class="grad">para ayudarte</span></h2>
       <p>Envíanos los detalles de tu proyecto y te orientamos hacia la solución digital que tu negocio necesita.</p>
       <div class="direct-contact">
         <div>
@@ -288,11 +305,36 @@
 <a class="telegram-float" href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" aria-label="Escribir por Telegram">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.2 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.5 1 12c-1-.3-1-1 .2-1.5L20.4 3c.9-.3 1.7.2 1.4 1.2Z"/></svg>
 </a>
+
 <footer>
-  <div class="footer-logo">GENESSIS<span>.</span></div>
-  <div class="footer-copy">© <span id="current-year">2026</span> Genessis UX Studio</div>
-  <div class="footer-links">
-    <a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener noreferrer">Behance</a><a href="https://www.linkedin.com/profile-thirdparty-redirect/AgFakOYy2VR4fwAAAZo3KrWiQ14MEO8fj-MVNzB9nXFxPaqxZHOy8lx_q--pV1T2vFL5JWyWgZcg29kOB2xeQ82nDybhIjfB9y9xzaKWe4cGKKVk1fXCkplypB8FPy2N">LinkedIn</a><a href="https://github.com/Gaby19-star" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <div class="footer-grid">
+    <div class="footer-col footer-brand">
+      <div class="footer-logo">Genessis<span>.</span></div>
+      <p>Diseño UX/UI y desarrollo web para negocios que quieren verse profesionales y crecer online.</p>
+      <div class="footer-badge"><span class="dot"></span>Disponible para nuevos proyectos</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Navegación</div>
+      <a href="#servicios">/servicios</a>
+      <a href="#portfolio">/portfolio</a>
+      <a href="#precios">/precios</a>
+      <a href="#contacto">/contacto</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contacto</div>
+      <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener">Telegram</a>
+      <span class="footer-plain">Venezuela · remoto LatAm</span>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Redes</div>
+      <a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener noreferrer">Behance</a>
+      <a href="https://www.linkedin.com/profile-thirdparty-redirect/AgFakOYy2VR4fwAAAZo3KrWiQ14MEO8fj-MVNzB9nXFxPaqxZHOy8lx_q--pV1T2vFL5JWyWgZcg29kOB2xeQ82nDybhIjfB9y9xzaKWe4cGKKVk1fXCkplypB8FPy2N" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/Gaby19-star" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="current-year">2026</span> Genessis UX Studio</span>
+    <span>Hecho a mano, sin plantillas</span>
   </div>
 </footer>
 

@@ -109,7 +109,7 @@ function parseProfileHTML(html) {
 
   return [...urls].slice(0, 24).map(url => {
     const raw = decodeURIComponent(url.split('/').pop() || 'Proyecto Behance').replace(/-/g, ' ');
-    return normalizeProject({ title: raw, url, desc: 'Proyecto publicado en Behance por Genesis UX Studio.', image: '' });
+    return normalizeProject({ title: raw, url, desc: 'Proyecto publicado en Behance por Genessis UX Studio.', image: '' });
   });
 }
 
@@ -125,7 +125,7 @@ function normalizeProject(project) {
     abbr: abbrFromTitle(title),
     url: project.url || PROFILE_URL,
     image: project.image || '',
-    desc: stripHTML(project.desc || 'Proyecto publicado en Behance por Genesis UX Studio.').slice(0, 190),
+    desc: stripHTML(project.desc || 'Proyecto publicado en Behance por Genessis UX Studio.').slice(0, 190),
     scope: scopeForType(type),
     role: type === 'dashboard' ? 'UX/UI + Sistema' : 'UX/UI + Web',
     year: yearFromDate(project.pubDate),
@@ -136,7 +136,7 @@ function normalizeProject(project) {
 async function fetchText(url) {
   const response = await fetch(url, {
     headers: {
-      'User-Agent': 'GenesisUXStudioSync/1.0',
+      'User-Agent': 'GenessisUXStudioSync/1.0',
       'Accept': 'application/rss+xml,text/xml,text/html;q=0.9,*/*;q=0.8'
     }
   });

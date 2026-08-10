@@ -114,7 +114,7 @@ function normalizeProject(project) {
     abbr: project.abbr || title.split(/\s+/).map(word => word[0]).join('').slice(0, 4).toUpperCase(),
     url: project.url || BEHANCE_PROFILE,
     image: project.image || '',
-    desc: project.desc || 'Proyecto publicado en Behance por Genesis UX Studio.',
+    desc: project.desc || 'Proyecto publicado en Behance por Genessis UX Studio.',
     scope: project.scope || scopeForType(type),
     role: project.role || 'Diseño digital',
     year: project.year || String(new Date().getFullYear()),
@@ -137,6 +137,10 @@ function labelForType(type) {
     app: 'UX/UI · App móvil',
     dashboard: 'Dashboard · Sistema'
   }[type] || 'Proyecto digital';
+}
+
+function tagForType(type) {
+  return { web: 'Web', app: 'App', dashboard: 'Sistema' }[type] || 'Web';
 }
 
 function scopeForType(type) {
@@ -184,19 +188,19 @@ function renderPortfolio() {
   const grid = document.getElementById('portfolio-grid');
   if (!grid) return;
 
-  const colors = ['pi-color-0', 'pi-color-1', 'pi-color-2', 'pi-color-3', 'pi-color-4', 'pi-color-5'];
   if (!projects.length) {
     grid.innerHTML = '<p style="color:var(--muted);font-size:14px;padding:40px;">No hay proyectos en esta categoría.</p>';
     return;
   }
 
-  grid.innerHTML = projects.map((project, index) => {
+  grid.innerHTML = projects.map(project => {
     const image = safeURL(project.image);
     return `
-      <button class="portfolio-item ${colors[index % colors.length]}" type="button" onclick="openProjectModal('${escapeHTML(project.id)}')">
-        ${image ? `<div class="portfolio-visual" style="background-image:url('${escapeHTML(image)}')"></div>` : ''}
-        <div class="pi-inner">${escapeHTML(String(project.abbr || '').slice(0, 5))}</div>
-        <div class="portfolio-overlay"></div>
+      <button class="portfolio-item" type="button" onclick="openProjectModal('${escapeHTML(project.id)}')">
+        <div class="portfolio-thumb" style="${image ? `background-image:url('${escapeHTML(image)}')` : ''}">
+          <span class="portfolio-type-tag">${escapeHTML(tagForType(project.type))}</span>
+          ${image ? '' : `<span class="pi-inner">${escapeHTML(String(project.abbr || '').slice(0, 5))}</span>`}
+        </div>
         <div class="portfolio-info">
           <div class="portfolio-cat">${escapeHTML(project.cat)}</div>
           <div class="portfolio-title">${escapeHTML(project.title)}</div>
@@ -230,7 +234,7 @@ function openProjectModal(id) {
   const image = safeURL(project.image);
 
   preview.textContent = image ? '' : String(project.abbr || '').slice(0, 5);
-  preview.style.backgroundImage = image ? `linear-gradient(rgba(73,34,91,0.35), rgba(73,34,91,0.75)), url('${image}')` : '';
+  preview.style.backgroundImage = image ? `linear-gradient(rgba(11,11,15,0.35), rgba(11,11,15,0.75)), url('${image}')` : '';
   preview.style.backgroundSize = image ? 'cover' : '';
   preview.style.backgroundPosition = image ? 'center' : '';
   document.getElementById('project-modal-cat').textContent = project.cat;
@@ -265,7 +269,12 @@ function sendContactMessage(event) {
   const name = document.getElementById('contact-name').value.trim();
   const email = document.getElementById('contact-email').value.trim();
   const message = document.getElementById('contact-message').value.trim();
-  const text = encodeURIComponent(`Hola Genesis UX Studio, soy ${name}. Mi correo es ${email}. ${message}`);
+  const text = encodeURIComponent(`Hola Genessis UX Studio, soy ${name}. Mi correo es ${email}. ${message}`);
+  window.open(`https://t.me/Genessisgarcia1?text=${text}`, '_blank', 'noopener');
+}
+
+function openTelegramPlan(planName) {
+  const text = encodeURIComponent(`Hola Genessis UX Studio, me interesa el plan "${planName}". ¿Podrías darme más detalles?`);
   window.open(`https://t.me/Genessisgarcia1?text=${text}`, '_blank', 'noopener');
 }
 
