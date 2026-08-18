@@ -1,6 +1,25 @@
 [
 
- {
+  {
+    "id": "reservaciones-salon",
+    "title": "reservaciones salon",
+    "cat": "UX/UI · App móvil",
+    "type": "app",
+    "abbr": "ADR",
+    "url": "https://www.behance.net/gallery/254464021/reservaciones-salon",
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/5d364d254464021.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
+    "desc": "Proyecto publicado en Behance por Genessis UX Studio.",
+    "scope": "App móvil",
+    "role": "UX/UI + Web",
+    "year": "2026",
+    "tools": [
+      "Mobile UI",
+      "Flujos",
+      "Prototipo"
+    ]
+  },
+
+{
     "id": "Guia-de-diseño",
     "title": "Guia de diseño",
     "cat": "UX/UI · Web",
@@ -41,13 +60,13 @@
   {
     "id": "rediseno-de-tu-despligue-digital",
     "title": "Rediseño de tu Despligue Digital",
-    "cat": "UX/UI · App móvil",
-    "type": "app",
+    "cat": "UX/UI · Web",
+    "type": "Web",
     "abbr": "RDTD",
     "url": "https://www.behance.net/gallery/251623225/Rediseno-de-tu-Despligue-Digital",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/source/e6ae9f251623225.Y3JvcCw5NDksNzQzLDMxNSww.png",
     "desc": "Proyecto publicado en Behance por Genessis UX Studio.",
-    "scope": "App móvil",
+    "scope": "Web",
     "role": "UX/UI + Web",
     "year": "2026",
     "tools": [
@@ -74,6 +93,7 @@
       "Responsive"
     ]
   },
+
   {
     "id": "app-del-reciclaje",
     "title": "App del reciclaje",
@@ -93,6 +113,7 @@
     ]
   },
   {
+
     "id": "sistema-de-inventario",
     "title": "Sistema de inventario",
     "cat": "Dashboard · Sistema",
@@ -149,13 +170,13 @@
   {
     "id": "finance-web",
     "title": "Finance-Web",
-    "cat": "UX/UI · App móvil",
-    "type": "app",
+    "cat": "UX/UI · Web",
+    "type": "Web",
     "abbr": "F",
     "url": "https://www.behance.net/gallery/243632895/Finance-Web",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/source/c36db4243632895.Y3JvcCwxMDI1LDgwMiw0MTMsMA.png",
     "desc": "Proyecto publicado en Behance por Genessis UX Studio.",
-    "scope": "App móvil",
+    "scope": "Web",
     "role": "UX/UI + Web",
     "year": "2026",
     "tools": [
