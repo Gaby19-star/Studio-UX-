@@ -114,7 +114,7 @@ function normalizeProject(project) {
     abbr: project.abbr || title.split(/\s+/).map(word => word[0]).join('').slice(0, 4).toUpperCase(),
     url: project.url || BEHANCE_PROFILE,
     image: project.image || '',
-    desc: project.desc || 'Proyecto publicado en Behance por Genessis UX Studio.',
+    desc: project.desc || 'Proyecto publicado en Behance por Genesis UX Studio.',
     scope: project.scope || scopeForType(type),
     role: project.role || 'Diseño digital',
     year: project.year || String(new Date().getFullYear()),
@@ -269,12 +269,12 @@ function sendContactMessage(event) {
   const name = document.getElementById('contact-name').value.trim();
   const email = document.getElementById('contact-email').value.trim();
   const message = document.getElementById('contact-message').value.trim();
-  const text = encodeURIComponent(`Hola Genessis UX Studio, soy ${name}. Mi correo es ${email}. ${message}`);
+  const text = encodeURIComponent(`Hola Genesis UX Studio, soy ${name}. Mi correo es ${email}. ${message}`);
   window.open(`https://t.me/Genessisgarcia1?text=${text}`, '_blank', 'noopener');
 }
 
 function openTelegramPlan(planName) {
-  const text = encodeURIComponent(`Hola Genessis UX Studio, me interesa el plan "${planName}". ¿Podrías darme más detalles?`);
+  const text = encodeURIComponent(`Hola Genesis UX Studio, me interesa el plan "${planName}". ¿Podrías darme más detalles?`);
   window.open(`https://t.me/Genessisgarcia1?text=${text}`, '_blank', 'noopener');
 }
 

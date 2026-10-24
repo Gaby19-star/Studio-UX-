@@ -366,7 +366,13 @@ h2 {
 
 /* PRICING */
 .pricing-section { background: var(--surface); }
-.pricing-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 64px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 64px; }
+.pricing-grid.pricing-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1080px; margin-left: auto; margin-right: auto; }
+.redes-sub { color: var(--muted); font-size: 16px; margin-top: 16px; max-width: 520px; }
+.service-card.service-wide { grid-column: 1 / -1; }
+.service-wide .service-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px 24px; }
+.service-more { display: inline-block; margin-top: 22px; font-family: 'Space Grotesk', sans-serif; font-size: 13px; color: var(--primary); text-decoration: none; }
+.service-more:hover { text-decoration: underline; }
 .pricing-card {
   padding: 32px 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 14px;
   position: relative; min-height: 100%;
@@ -405,7 +411,10 @@ h2 {
 
 @media (max-width: 1180px) {
   .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-  .pricing-card.featured { grid-column: span 2; }
+  .pricing-grid.pricing-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .pricing-grid.pricing-grid-3 { grid-template-columns: 1fr; max-width: 460px; }
 }
 
 /* CONTACT HELP */
