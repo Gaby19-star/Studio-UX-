@@ -1,0 +1,2 @@
+Coloca aqui tu CV exportado como PDF con este nombre exacto:
+CV_Genessis_Garcia.pdf

@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Genesis UX Studio — UX/UI, Web y Diseño para Redes</title>
-<meta name="description" content="Diseño web, landing pages y contenido para redes sociales para negocios y emprendedores que quieren conseguir más clientes.">
+<title>Genessis Garcia — Desarrolladora Full Stack y Diseñadora UX/UI</title>
+<meta name="description" content="Genessis Garcia, ingeniera en informática, desarrolladora full stack (React, Next.js, Node.js, FastAPI, PostgreSQL) y diseñadora UX/UI. Disponible para empleo y proyectos freelance.">
+<meta property="og:title" content="Genessis Garcia — Desarrolladora Full Stack y Diseñadora UX/UI">
+<meta property="og:description" content="Diseño y código para productos digitales. Proyectos, CV y contacto.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
@@ -12,11 +15,12 @@
 <body>
 
 <nav id="navbar">
-  <a href="#" class="nav-logo">Genesis<span>.</span></a>
+  <a href="#" class="nav-logo">Genessis<span>.</span></a>
   <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="nav-links" aria-expanded="false" onclick="toggleMenu()"><span></span></button>
   <ul class="nav-links" id="nav-links">
     <li><a href="#servicios">/servicios</a></li>
-    <li><a href="#portfolio">/portfolio</a></li>
+    <li><a href="#portfolio">/proyectos</a></li>
+    <li><a href="#sobre-mi">/sobre-mi</a></li>
     <li><a href="#precios">/precios</a></li>
     <li><a href="#redes">/redes</a></li>
     <li><a href="#contacto">/contacto</a></li>
@@ -27,17 +31,17 @@
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="hero-badge"><span class="dot"></span>Disponible para nuevos proyectos</div>
-      <h1>Diseño y código<br>para negocios que<br><span class="grad">quieren crecer</span></h1>
-      <p class="hero-desc">Soy Genesis, diseñadora UX/UI y desarrolladora full stack. Construyo interfaces claras y webs rápidas para startups, negocios y emprendedores que quieren destacar online. También diseño el contenido de tus redes.</p>
+      <div class="hero-badge"><span class="dot"></span>Disponible para empleo y proyectos freelance</div>
+      <h1>Diseño y código<br>para productos<br><span class="grad">digitales</span></h1>
+      <p class="hero-desc">Soy Genessis, ingeniera en informática, desarrolladora full stack y diseñadora UX/UI. Diseño interfaces claras en Figma y las construyo con React, Next.js, Node.js, FastAPI y PostgreSQL, para empresas y emprendedores que quieren un producto digital sólido.</p>
       <div class="hero-actions">
         <a href="#portfolio" class="btn-primary">Ver proyectos ↗</a>
-        <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" class="btn-secondary">Hablemos de tu proyecto →</a>
+        <a href="cv/CV_Genessis_Garcia.pdf" download class="btn-secondary">Descargar CV ↓</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Años de experiencia</div></div>
-        <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Proyectos entregados</div></div>
-        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Clientes satisfechos</div></div>
+        <div class="stat"><div class="stat-num">120%</div><div class="stat-label">Objetivos superados en agencia</div></div>
+        <div class="stat"><div class="stat-num">95%</div><div class="stat-label">Satisfacción de clientes</div></div>
       </div>
     </div>
     <div class="hero-panel" aria-hidden="true">
@@ -47,8 +51,8 @@
           <div class="panel-bar-title">genesisuxstudio.status</div>
         </div>
         <div class="panel-body">
-          <div class="panel-row"><span class="panel-key">rol</span><span class="panel-val">UX/UI Design + Full Stack</span></div>
-          <div class="panel-row"><span class="panel-key">stack</span><span class="panel-val">React · Next.js · Node · Figma</span></div>
+          <div class="panel-row"><span class="panel-key">rol</span><span class="panel-val">Full Stack + UX/UI Design</span></div>
+          <div class="panel-row"><span class="panel-key">stack</span><span class="panel-val">React · Next.js · Node · FastAPI · PostgreSQL · Figma</span></div>
           <div class="panel-row"><span class="panel-key">base</span><span class="panel-val">Venezuela, remoto LatAm</span></div>
           <div class="panel-row"><span class="panel-key">estado</span><span class="panel-val panel-status"><span class="dot"></span>Aceptando proyectos</span></div>
         </div>
@@ -95,9 +99,33 @@
 
 <section class="section" id="portfolio">
   <div class="section-header reveal">
-    <div><div class="section-label">Nuestro trabajo</div><h2>Portfolio<br>seleccionado</h2></div>
+    <div><div class="section-label">Mi trabajo</div><h2>Proyectos<br>destacados</h2></div>
     <a href="https://www.behance.net/genessisgarcia" class="section-link" target="_blank" rel="noopener">Ver Behance →</a>
   </div>
+  <div class="services-grid case-grid">
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">Full stack · Sistema de gestión</div>
+      <div class="service-title">Refricool</div>
+      <p class="service-desc">Sistema de inventario, compras y ventas para una empresa de refrigeración. Proyecto sociotecnológico de grado, desarrollado en equipo, con autenticación segura y documentación completa.</p>
+      <ul class="service-list"><li>FastAPI + PostgreSQL</li><li>React / Next.js</li><li>JWT/RS256, bcrypt, HTTPS/TLS</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">Full stack · E-commerce</div>
+      <div class="service-title">FrutiYogur</div>
+      <p class="service-desc">Evolución de un sitio estático a una plataforma con backend, base de datos de nueve tablas, carrito de compra y cuentas de usuario.</p>
+      <ul class="service-list"><li>Next.js (App Router) + TypeScript</li><li>Tailwind CSS</li><li>Drizzle ORM + PostgreSQL</li></ul>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-top-line"></div>
+      <div class="service-num">UX/UI · App móvil</div>
+      <div class="service-title">Coffee Cat</div>
+      <p class="service-desc">Flujo completo de 13 pantallas (onboarding, registro, catálogo, carrito, checkout y recuperación de contraseña) con sistema de diseño propio y prototipo interactivo.</p>
+      <ul class="service-list"><li>Figma</li><li>Sistema de diseño</li><li>Prototipo interactivo</li></ul>
+    </div>
+  </div>
+  <div class="section-label reveal" style="margin:80px 0 24px;">Más diseños · Behance</div>
   <div class="portfolio-toolbar reveal" aria-label="Filtrar proyectos">
     <button class="portfolio-filter active" type="button" data-filter="all">Todos</button>
     <button class="portfolio-filter" type="button" data-filter="web">Web</button>
@@ -108,7 +136,7 @@
 
   </div>
   <div class="portfolio-note reveal">
-    <span>Proyectos publicados en Behance</span>
+    <span>Diseños publicados en Behance</span>
     <a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener">Explorar portafolio completo →</a>
   </div>
 </section>
@@ -132,9 +160,32 @@
   </div>
 </div>
 
+<section class="section about-section" id="sobre-mi">
+  <div class="section-header reveal">
+    <div><div class="section-label">Sobre mí</div><h2>Ingeniera en Informática<br>y diseñadora UX/UI</h2></div>
+  </div>
+  <div class="about-grid reveal">
+    <div class="about-copy">
+      <p>Soy ingeniera en informática (egresada, título en trámite) y TSU en informática. Combino el diseño de interfaces con el desarrollo full stack: diseño en Figma, construyo con React, Next.js, Node.js y FastAPI, y cuido la seguridad y la base de datos desde el inicio.</p>
+      <p>He trabajado en agencias de diseño web y marketing digital, levantando requerimientos de clientes y entregando interfaces usables. Hoy desarrollo sistemas y sitios web para negocios reales, y busco sumarme a un equipo donde pueda aportar código limpio y pensamiento centrado en el usuario.</p>
+      <div class="about-actions">
+        <a href="cv/CV_Genessis_Garcia.pdf" download class="btn-primary">Descargar CV ↓</a>
+        <a href="https://www.linkedin.com/in/genessis-garcia-91a61a31a" target="_blank" rel="noopener noreferrer" class="btn-outline">LinkedIn</a>
+        <a href="https://github.com/Gaby19-star" target="_blank" rel="noopener noreferrer" class="btn-outline">GitHub</a>
+      </div>
+    </div>
+    <dl class="about-facts">
+      <dt>Formación</dt><dd>Ingeniería en Informática (2022 – 2026), Universidad Politécnica Territorial de Barlovento "Argelia Laya"</dd>
+      <dt>Experiencia</dt><dd>Diseño web y UX/UI, asesoría técnica de productos digitales y desarrollo freelance</dd>
+      <dt>Stack</dt><dd>React · Next.js · TypeScript · Node.js · FastAPI · PostgreSQL · Figma</dd>
+      <dt>Disponibilidad</dt><dd>Inmediata · Remoto, híbrido o presencial</dd>
+    </dl>
+  </div>
+</section>
+
 <section class="section services-section" id="servicios">
   <div class="section-header reveal">
-    <div><div class="section-label">Lo que hacemos</div><h2>Servicios<br>digitales</h2></div>
+    <div><div class="section-label">Lo que hago</div><h2>Servicios<br>digitales</h2></div>
   </div>
   <div class="services-grid">
     <div class="service-card reveal">
@@ -169,7 +220,7 @@
       <div class="service-top-line"></div>
       <div class="service-num">05</div>
       <div class="service-title">Analítica & Resultados</div>
-      <p class="service-desc">Implementamos medición para entender qué hacen tus visitantes y tomar mejores decisiones después del lanzamiento.</p>
+      <p class="service-desc">Implemento medición para entender qué hacen tus visitantes y tomar mejores decisiones después del lanzamiento.</p>
       <ul class="service-list"><li>Eventos clave</li><li>Seguimiento de formularios</li><li>Reportes simples</li><li>Mejoras continuas</li></ul>
     </div>
     <div class="service-card reveal">
@@ -192,15 +243,15 @@
 
 <section class="section">
   <div class="section-header reveal" style="justify-content:center;flex-direction:column;align-items:center;text-align:center;">
-    <div class="section-label" style="justify-content:center;">Cómo trabajamos</div>
-    <h2>Nuestro proceso</h2>
+    <div class="section-label" style="justify-content:center;">Cómo trabajo</div>
+    <h2>Mi proceso</h2>
   </div>
   <div class="process-steps">
-    <div class="process-step reveal"><span class="step-num">01</span><div class="step-title">Consulta</div><p class="step-desc">Escuchamos tu idea, detectamos necesidades y definimos el objetivo principal del proyecto.</p></div>
-    <div class="process-step reveal"><span class="step-num">02</span><div class="step-title">Planificación</div><p class="step-desc">Ordenamos secciones, contenidos, funcionalidades y prioridades antes de diseñar.</p></div>
-    <div class="process-step reveal"><span class="step-num">03</span><div class="step-title">Diseño & Desarrollo</div><p class="step-desc">Creamos la experiencia visual y construimos una web rápida, responsive y clara.</p></div>
-    <div class="process-step reveal"><span class="step-num">04</span><div class="step-title">Lanzamiento</div><p class="step-desc">Probamos, ajustamos y publicamos el proyecto con una entrega ordenada.</p></div>
-    <div class="process-step reveal"><span class="step-num">05</span><div class="step-title">Soporte</div><p class="step-desc">Te acompañamos después del lanzamiento con mejoras, mantenimiento y ajustes.</p></div>
+    <div class="process-step reveal"><span class="step-num">01</span><div class="step-title">Consulta</div><p class="step-desc">Escucho tu idea, detecto necesidades y defino el objetivo principal del proyecto.</p></div>
+    <div class="process-step reveal"><span class="step-num">02</span><div class="step-title">Planificación</div><p class="step-desc">Ordeno secciones, contenidos, funcionalidades y prioridades antes de diseñar.</p></div>
+    <div class="process-step reveal"><span class="step-num">03</span><div class="step-title">Diseño & Desarrollo</div><p class="step-desc">Creo la experiencia visual y construyo una web rápida, responsive y clara.</p></div>
+    <div class="process-step reveal"><span class="step-num">04</span><div class="step-title">Lanzamiento</div><p class="step-desc">Pruebo, ajusto y publico el proyecto con una entrega ordenada.</p></div>
+    <div class="process-step reveal"><span class="step-num">05</span><div class="step-title">Soporte</div><p class="step-desc">Te acompaño después del lanzamiento con mejoras, mantenimiento y ajustes.</p></div>
   </div>
 </section>
 
@@ -290,12 +341,12 @@
   <div class="contact-help-grid reveal">
     <div class="contact-help-copy">
       <div class="section-label">Contacto</div>
-      <h2>Estamos aquí<br><span class="grad">para ayudarte</span></h2>
-      <p>Envíanos los detalles de tu proyecto y te orientamos hacia la solución digital que tu negocio necesita.</p>
+      <h2>Hablemos de<br><span class="grad">tu proyecto</span></h2>
+      <p>Cuéntame los detalles de tu proyecto y te oriento hacia la solución digital que tu negocio necesita.</p>
       <div class="direct-contact">
         <div>
-          <span>¿Prefieres hablarnos directamente?</span>
-          <strong>Respondemos por Telegram para revisar tu idea, tiempos y próximos pasos.</strong>
+          <span>¿Prefieres escribirme directamente?</span>
+          <strong>Respondo por Telegram para revisar tu idea, tiempos y próximos pasos.</strong>
         </div>
         <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener" class="telegram-inline">Abrir Telegram →</a>
       </div>
@@ -311,7 +362,7 @@
       </div>
       <div class="form-group">
         <label class="form-label" for="contact-message">Mensaje</label>
-        <textarea id="contact-message" class="form-input form-textarea" placeholder="Cuéntanos qué necesitas crear, mejorar o automatizar" required></textarea>
+        <textarea id="contact-message" class="form-input form-textarea" placeholder="Cuéntame qué necesitas crear, mejorar o automatizar" required></textarea>
       </div>
       <button class="btn-submit" type="submit">Enviar mensaje →</button>
       <p class="contact-form-note">El botón abrirá Telegram para continuar la conversación.</p>
@@ -324,11 +375,11 @@
     <h2>¿Tienes dudas?</h2>
   </div>
   <div class="faq-list">
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cuánto tiempo toma hacer una web?<div class="faq-icon">+</div></div><div class="faq-a">Depende del plan. Una Landing Page suele tomar 7–10 días hábiles, una Web Corporativa entre 14–21 días y un sistema se estima por módulos después de definir el alcance. Siempre trabajamos con plazos acordados y te mantenemos informado en cada etapa.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Qué necesito para comenzar?<div class="faq-icon">+</div></div><div class="faq-a">Solo necesitas tener claro el objetivo de tu web. Nosotros te guiamos en todo lo demás: textos, imágenes, estructura. Si ya tienes contenido propio, mucho mejor.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Cuánto tiempo toma hacer una web?<div class="faq-icon">+</div></div><div class="faq-a">Depende del plan. Una Landing Page suele tomar 7–10 días hábiles, una Web Corporativa entre 14–21 días y un sistema se estima por módulos después de definir el alcance. Siempre trabajo con plazos acordados y te mantengo informado en cada etapa.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Qué necesito para comenzar?<div class="faq-icon">+</div></div><div class="faq-a">Solo necesitas tener claro el objetivo de tu web. Yo te guío en todo lo demás: textos, imágenes, estructura. Si ya tienes contenido propio, mucho mejor.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿La web queda en mis manos después del proyecto?<div class="faq-icon">+</div></div><div class="faq-a">Absolutamente. Al finalizar recibes todos los accesos: hosting, dominio, panel de administración y código fuente. Tu web es 100% tuya desde el primer día.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Pueden actualizar mi web actual?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Ofrecemos rediseño UX, migración y mantenimiento para webs existentes. Analizamos tu sitio, identificamos oportunidades y proponemos una solución a medida.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Ofrecen soporte post-lanzamiento?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Los planes web incluyen soporte gratuito post-entrega. Además ofrecemos mantenimiento mensual con actualizaciones, backups y soporte técnico prioritario.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Pueden actualizar mi web actual?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Ofrezco rediseño UX, migración y mantenimiento para webs existentes. Analizo tu sitio, identifico oportunidades y propongo una solución a medida.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Ofrecen soporte post-lanzamiento?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Los planes web incluyen soporte gratuito post-entrega. Además ofrezco mantenimiento mensual con actualizaciones, backups y soporte técnico prioritario.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">¿Los archivos de redes son editables?<div class="faq-icon">+</div></div><div class="faq-a">Sí. Todos los kits de contenido incluyen archivos editables en Canva, para que puedas cambiar textos, fotos y colores cuando lo necesites.</div></div>
   </div>
 </section>
@@ -339,7 +390,7 @@
     <div class="cta-title">Construyamos la próxima experiencia digital de tu negocio</div>
   </div>
   <div class="cta-actions">
-    <a href="https://t.me/Genessisgarcia1" class="btn-white" target="_blank" rel="noopener">Hablar con el equipo →</a>
+    <a href="https://t.me/Genessisgarcia1" class="btn-white" target="_blank" rel="noopener">Hablemos →</a>
   </div>
 </div>
 
@@ -350,9 +401,9 @@
 <footer>
   <div class="footer-grid">
     <div class="footer-col footer-brand">
-      <div class="footer-logo">Genesis<span>.</span></div>
+      <div class="footer-logo">Genessis<span>.</span></div>
       <p>Diseño UX/UI y desarrollo web para negocios que quieren verse profesionales y crecer online.</p>
-      <div class="footer-badge"><span class="dot"></span>Disponible para nuevos proyectos</div>
+      <div class="footer-badge"><span class="dot"></span>Disponible para empleo y proyectos freelance</div>
     </div>
     <div class="footer-col">
       <div class="footer-col-title">Navegación</div>
@@ -364,18 +415,19 @@
     </div>
     <div class="footer-col">
       <div class="footer-col-title">Contacto</div>
+      <a href="mailto:garciahernandezgenessis@gmail.com@gmail.com">garciahernandezgenessis@gmail.com@gmail.com</a>
       <a href="https://t.me/Genessisgarcia1" target="_blank" rel="noopener">Telegram</a>
       <span class="footer-plain">Venezuela · remoto LatAm</span>
     </div>
     <div class="footer-col">
       <div class="footer-col-title">Redes</div>
       <a href="https://www.behance.net/genessisgarcia" target="_blank" rel="noopener noreferrer">Behance</a>
-      <a href="https://www.linkedin.com/profile-thirdparty-redirect/AgFakOYy2VR4fwAAAZo3KrWiQ14MEO8fj-MVNzB9nXFxPaqxZHOy8lx_q--pV1T2vFL5JWyWgZcg29kOB2xeQ82nDybhIjfB9y9xzaKWe4cGKKVk1fXCkplypB8FPy2N" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/genessis-garcia-91a61a31a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/Gaby19-star" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="current-year">2026</span> Genesis UX Studio</span>
+    <span>© <span id="current-year">2026</span> Genessis Garcia · Genessis UX Studio</span>
     <span>Hecho a mano, sin plantillas</span>
   </div>
 </footer>
